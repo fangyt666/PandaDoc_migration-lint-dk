@@ -1,0 +1,7 @@
+from .model import SegmentLocator
+
+BACKWARD_INCOMPATIBLE_OPERATIONS: List[SegmentLocator] = []
+BACKWARD_COMPATIBLE_OPERATIONS: List[SegmentLocator] = []
+DATA_MIGRATION_OPERATIONS = []
+RESTRICTED_OPERATIONS: List[SegmentLocator] = []
+IGNORED_OPERATIONS = []
